@@ -20,7 +20,7 @@
 
 ### **6. Modes:**
 
-* La fonction de ce bouton est contextuelle et dépend du type de site web. Il peut rediriger vers une page de sélection du mode d'affichage (par exemple, clair/sombre), une page de paramètres de personnalisation de l'interface, ou une section dédiée à la mode vestimentaire (dans le cas d'un site e-commerce).
+* La fonction de ce bouton redirige vers une page de sélection du mode d'affichage (clair/sombre).
 
 ### **7. Contactez-nous:**
 
