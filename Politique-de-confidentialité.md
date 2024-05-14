@@ -3,7 +3,7 @@
 
 ### Préambule
 
-La protection des données à caractère personnel est une priorité absolue chez WELTARE Strategies. Dans le cadre de notre engagement envers la transparence et le respect de votre vie privée, nous collectons et traitons les informations de manière responsable, conformément au Règlement Général sur la Protection des Données (RGPD).
+La protection des données à caractère personnel est une priorité absolue chez AMMI MarkeTIC. Dans le cadre de notre engagement envers la transparence et le respect de votre vie privée, nous collectons et traitons les informations de manière responsable, conformément au Règlement Général sur la Protection des Données (RGPD).
 
 ### Rappel des Notions Clés
 
